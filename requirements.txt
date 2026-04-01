@@ -1,0 +1,13 @@
+pandas
+matplotlib
+scikit-learn
+sentence-transformers
+kiwipiepy
+gensim
+scipy
+networkx
+tqdm
+python-dotenv
+openpyxl
+requests
+neo4j
